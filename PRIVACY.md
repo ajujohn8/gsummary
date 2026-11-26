@@ -1,0 +1,1 @@
+This app is used only by its developer. It reads the developer's own Gmail with read-only access, processes it locally on the developer's computer, and sends a summary to the developer's private Telegram chat. No data is shared with third parties or stored on any server.
